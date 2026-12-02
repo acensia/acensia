@@ -19,7 +19,8 @@
 - **Seoul National University (B.S. in Electrical and Computer Engineering)**  
   *2017.03 ~ 2022.02*
 
-
+---
+![Claude](https://img.shields.io/badge/claude-white?logo=claude)
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -30,6 +31,9 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![TSX](https://img.shields.io/badge/TSX-3178C6?style=flat&logo=typescript&logoColor=white)
 ![TypeScript](https://shields.io/badge/TypeScript-3178C6?logo=TypeScript&logoColor=FFF&style=flat-square)-->
+
+---
+
 
 <!--
 ### GitHub repos
